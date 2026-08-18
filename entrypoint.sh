@@ -11,7 +11,8 @@ fi
 
 # Start Anvil as a background process
 anvil \
-    --balance 1000  \
+    --accounts $FUNDED_ACCOUNTS \
+    --balance $ACCOUNT_BALANCE \
     --state $DB \
     --host 0.0.0.0 \
     --port $RPC_PORT \
